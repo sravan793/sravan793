@@ -6,6 +6,9 @@
 **I build software with AI and turn ideas into products, fast.**<br>
 First-year CS at Newton School of Technology. Building a startup in stealth.
 
+[![Portfolio](https://img.shields.io/badge/portfolio-live-6e40c9?style=flat-square)](https://sravan793.github.io/portfolio/)
+[![X](https://img.shields.io/badge/X-@sdvngupta9-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/sdvngupta9)
+
 &nbsp;
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -26,10 +29,9 @@ First-year CS at Newton School of Technology. Building a startup in stealth.
 
 | Project | What it is |
 | :--- | :--- |
-| **[bugfinder](https://bugfinder.manus.space)** · [code](https://github.com/sravan793/bugfinder) | Turn "it's broken" into a developer-ready GitHub issue in 60 seconds. Built with Manus AI. |
-| **[digital-detective](https://github.com/sravan793/digital-detective-8027)** | An 8-mission Git and Linux investigation. |
-| **[new-website](https://github.com/sravan793/new-website)** | A hand-built site, no frameworks. |
-| **[my-portfolio](https://github.com/sravan793/my-portfolio-)** | My corner of the internet. |
+| **[BugFinder](https://bugfinder.manus.space)** · [code](https://github.com/sravan793/bugfinder) | Turn "it's broken" into a developer-ready GitHub issue in 60 seconds. Built with Manus AI. |
+| **[Portfolio](https://sravan793.github.io/portfolio/)** · [code](https://github.com/sravan793/portfolio) | My corner of the internet. Hand-written HTML and CSS, no frameworks. |
+| **[Digital Detective](https://github.com/sravan793/digital-detective-8027)** | An 8-mission Git and Linux investigation. |
 
 ### Next up
 - HackerRank Orchestrate · Dec 2026
@@ -43,7 +45,3 @@ First-year CS at Newton School of Technology. Building a startup in stealth.
 </p>
 
 ![Profile views](https://komarev.com/ghpvc/?username=sravan793&label=profile%20views&color=6e40c9&style=flat)
-
-&nbsp;
-
-[X](https://x.com/sdvngupta9) &nbsp;·&nbsp; [GitHub](https://github.com/sravan793)

@@ -21,21 +21,29 @@ First-year CS at Newton School of Technology. Building a startup in stealth.
 
 &nbsp;
 
+### Featured
+
+<p>
+  <a href="https://sravan793.github.io/photon/"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=sravan793&repo=photon&theme=tokyonight&hide_border=true" alt="Photon" /></a>
+  <a href="https://sravan793.github.io/ping/"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=sravan793&repo=ping&theme=tokyonight&hide_border=true" alt="Ping" /></a>
+</p>
+
+&nbsp;
+
 ### Now
 - Building an AI-first product in stealth
 - Exploring agent workflows with Claude Code and Codex
 
 ### Projects
 
-| Project | What it is |
-| :--- | :--- |
-| **[Photon](https://sravan793.github.io/photon/)** · [code](https://github.com/sravan793/photon) | A path tracer written from scratch in JavaScript. Real glass, metal and soft shadows, rendering live in your browser. 27 tests, CI. |
-| **[Ping](https://github.com/sravan793/ping)** | Real-time chat: one-to-one and group rooms, live presence, message history. React + Supabase Realtime + Postgres with row-level security on every table. 37 tests. |
-| **[GitCard](https://sravan793.github.io/gitcard/)** · [code](https://github.com/sravan793/gitcard) | Your GitHub as a shareable card. One HTML file, no dependencies, exports a real SVG. |
-| **[TextDiff](https://sravan793.github.io/textdiff/)** · [code](https://github.com/sravan793/textdiff) | Compare two texts line by line, in the browser. Hand-written diff engine, 49 tests, CI on every push. |
-| **[BugFinder](https://bugfinder.manus.space)** · [code](https://github.com/sravan793/bugfinder) | Turn "it's broken" into a developer-ready GitHub issue in 60 seconds. Built with Manus AI. |
-| **[Portfolio](https://sravan793.github.io/portfolio/)** · [code](https://github.com/sravan793/portfolio) | My corner of the internet. Hand-written HTML and CSS, no frameworks. |
-| **[Digital Detective](https://github.com/sravan793/digital-detective-8027)** | An 8-mission Git and Linux investigation. |
+| Project | What it is | Live |
+| :--- | :--- | :--- |
+| **Photon** | A path tracer written from scratch in JavaScript. Real glass, metal and soft shadows, rendering live in your browser. 27 tests, CI. | [demo](https://sravan793.github.io/photon/) |
+| **Ping** | Real-time chat: one-to-one and group rooms, live presence, message history. React + Supabase Realtime + Postgres with row-level security on every table. 37 tests. | [app](https://sravan793.github.io/ping/) |
+| **GitCard** | Your GitHub as a shareable card. One HTML file, no dependencies, exports a real SVG. | [demo](https://sravan793.github.io/gitcard/) |
+| **TextDiff** | Compare two texts line by line, in the browser. Hand-written diff engine, 49 tests, CI on every push. | [demo](https://sravan793.github.io/textdiff/) |
+| **BugFinder** | Turn "it's broken" into a developer-ready GitHub issue in 60 seconds. Built with Manus AI. | [app](https://bugfinder.manus.space) |
+| **Portfolio** | My corner of the internet. Hand-written HTML and CSS, no frameworks. | [site](https://sravan793.github.io/portfolio/) |
 
 ### Next up
 - HackerRank Orchestrate · Dec 2026

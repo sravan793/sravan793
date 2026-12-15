@@ -86,7 +86,7 @@ test('the section names the repositories and commits', () => {
   assert.ok(md.includes('sravan793/photon'));
   assert.ok(md.includes('render glass'));
   assert.ok(md.includes('a path tracer'));
-  assert.ok(md.includes('Updated'));
+  assert.ok(!md.includes('scheduled workflow'));
 });
 
 test('the section copes with no activity at all', () => {

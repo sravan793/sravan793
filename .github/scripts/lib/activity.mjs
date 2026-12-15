@@ -80,9 +80,6 @@ export function buildActivitySection({ pushes, repos, now = new Date() } = {}) {
     }
   }
 
-  lines.push('');
-  lines.push(`<sub>Updated ${shortDate(now.toISOString())} · written by a scheduled workflow, not by hand</sub>`);
-
   return lines.join('\n');
 }
 

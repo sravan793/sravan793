@@ -35,7 +35,7 @@ First-year CS at Newton School of Technology. Building a startup in stealth.
 
 | When | Repository | Last commit |
 | :--- | :--- | :--- |
-| 15 Dec | [sravan793/sravan793](https://github.com/sravan793/sravan793) | activity: real commit messages from each repo |
+| 15 Dec | [sravan793/sravan793](https://github.com/sravan793/sravan793) | activity: drop the footer line |
 | 15 Dec | [sravan793/spendwise](https://github.com/sravan793/spendwise) | docs: add screenshots to README |
 | 15 Dec | [sravan793/ping](https://github.com/sravan793/ping) | relative asset paths for Pages, and a note on credentials |
 | 15 Dec | [sravan793/photon](https://github.com/sravan793/photon) | the viewer: progressive render loop on a canvas |
@@ -45,8 +45,6 @@ First-year CS at Newton School of Technology. Building a startup in stealth.
 - **[spendwise](https://github.com/sravan793/spendwise)** — SpendWise – full-stack personal finance manager (FastAPI, PostgreSQL, React, TypeScript) _(TypeScript)_
 - **[ping](https://github.com/sravan793/ping)** — Real-time chat: one-to-one and group rooms, live presence, message history. React + Supabase Realtime + Postgres with row-level security. _(JavaScript)_
 - **[photon](https://github.com/sravan793/photon)** — A path tracer written from scratch in JavaScript. Real glass, metal and soft shadows, rendered live in your browser tab. _(JavaScript)_
-
-<sub>Updated 15 Dec · written by a scheduled workflow, not by hand</sub>
 <!-- activity:end -->
 
 &nbsp;

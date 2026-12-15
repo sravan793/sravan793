@@ -29,6 +29,7 @@ First-year CS at Newton School of Technology. Building a startup in stealth.
 
 | Project | What it is |
 | :--- | :--- |
+| **[GitCard](https://sravan793.github.io/gitcard/)** · [code](https://github.com/sravan793/gitcard) | Your GitHub as a shareable card. One HTML file, no dependencies, exports a real SVG. |
 | **[BugFinder](https://bugfinder.manus.space)** · [code](https://github.com/sravan793/bugfinder) | Turn "it's broken" into a developer-ready GitHub issue in 60 seconds. Built with Manus AI. |
 | **[Portfolio](https://sravan793.github.io/portfolio/)** · [code](https://github.com/sravan793/portfolio) | My corner of the internet. Hand-written HTML and CSS, no frameworks. |
 | **[Digital Detective](https://github.com/sravan793/digital-detective-8027)** | An 8-mission Git and Linux investigation. |

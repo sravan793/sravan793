@@ -30,6 +30,14 @@ First-year CS at Newton School of Technology. Building a startup in stealth.
 
 &nbsp;
 
+<!-- activity:start -->
+### Recent activity
+
+_This block rewrites itself every night._
+<!-- activity:end -->
+
+&nbsp;
+
 ### Now
 - Building an AI-first product in stealth
 - Exploring agent workflows with Claude Code and Codex

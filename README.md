@@ -35,9 +35,10 @@ First-year CS at Newton School of Technology. Building a startup in stealth.
 
 | When | Repository | Last commit |
 | :--- | :--- | :--- |
-| 14 Dec | [sravan793/portfolio](https://github.com/sravan793/portfolio) | pushed changes |
-| 26 Nov | [sravan793/digital-detective-8027](https://github.com/sravan793/digital-detective-8027) | pushed changes |
-| 26 Nov | [sravan793/sravan793](https://github.com/sravan793/sravan793) | pushed changes |
+| 15 Dec | [sravan793/sravan793](https://github.com/sravan793/sravan793) | activity: real commit messages from each repo |
+| 15 Dec | [sravan793/spendwise](https://github.com/sravan793/spendwise) | docs: add screenshots to README |
+| 15 Dec | [sravan793/ping](https://github.com/sravan793/ping) | relative asset paths for Pages, and a note on credentials |
+| 15 Dec | [sravan793/photon](https://github.com/sravan793/photon) | the viewer: progressive render loop on a canvas |
 
 ### Newest repositories
 

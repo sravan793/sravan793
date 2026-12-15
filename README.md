@@ -13,8 +13,8 @@ First-year CS at Newton School of Technology. Building a startup in stealth.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Postgres](https://img.shields.io/badge/Postgres-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -30,6 +30,7 @@ First-year CS at Newton School of Technology. Building a startup in stealth.
 | Project | What it is |
 | :--- | :--- |
 | **[Photon](https://sravan793.github.io/photon/)** · [code](https://github.com/sravan793/photon) | A path tracer written from scratch in JavaScript. Real glass, metal and soft shadows, rendering live in your browser. 27 tests, CI. |
+| **[Ping](https://github.com/sravan793/ping)** | Real-time chat: one-to-one and group rooms, live presence, message history. React + Supabase Realtime + Postgres with row-level security on every table. 37 tests. |
 | **[GitCard](https://sravan793.github.io/gitcard/)** · [code](https://github.com/sravan793/gitcard) | Your GitHub as a shareable card. One HTML file, no dependencies, exports a real SVG. |
 | **[TextDiff](https://sravan793.github.io/textdiff/)** · [code](https://github.com/sravan793/textdiff) | Compare two texts line by line, in the browser. Hand-written diff engine, 49 tests, CI on every push. |
 | **[BugFinder](https://bugfinder.manus.space)** · [code](https://github.com/sravan793/bugfinder) | Turn "it's broken" into a developer-ready GitHub issue in 60 seconds. Built with Manus AI. |

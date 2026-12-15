@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { latestPushes, newestRepos, buildActivitySection, replaceSection } from '../.github/scripts/lib/activity.mjs';
+import { pushesFromEvents, pushesFromRepoCommits, newestRepos, buildActivitySection, replaceSection } from '../.github/scripts/lib/activity.mjs';
 
 const push = (repo, message, at) => ({
   type: 'PushEvent',
@@ -10,14 +10,14 @@ const push = (repo, message, at) => ({
 });
 
 test('latestPushes takes the newest commit message per repo', () => {
-  const rows = latestPushes([push('sravan793/ping', 'add realtime channels', '2026-12-15T05:00:00Z')]);
+  const rows = pushesFromEvents([push('sravan793/ping', 'add realtime channels', '2026-12-15T05:00:00Z')]);
   assert.equal(rows.length, 1);
   assert.equal(rows[0].message, 'add realtime channels');
   assert.equal(rows[0].repo, 'sravan793/ping');
 });
 
 test('latestPushes keeps only the most recent push per repo', () => {
-  const rows = latestPushes([
+  const rows = pushesFromEvents([
     push('sravan793/ping', 'second', '2026-12-15T05:00:00Z'),
     push('sravan793/ping', 'first', '2026-12-14T05:00:00Z')
   ]);
@@ -26,7 +26,7 @@ test('latestPushes keeps only the most recent push per repo', () => {
 });
 
 test('latestPushes respects the limit', () => {
-  const rows = latestPushes([
+  const rows = pushesFromEvents([
     push('a/one', 'x', '2026-12-15T05:00:00Z'),
     push('a/two', 'y', '2026-12-15T04:00:00Z'),
     push('a/three', 'z', '2026-12-15T03:00:00Z')
@@ -35,18 +35,23 @@ test('latestPushes respects the limit', () => {
 });
 
 test('latestPushes ignores events that are not pushes', () => {
-  const rows = latestPushes([{ type: 'WatchEvent', repo: { name: 'a/b' }, payload: {} }]);
+  const rows = pushesFromEvents([{ type: 'WatchEvent', repo: { name: 'a/b' }, payload: {} }]);
   assert.deepEqual(rows, []);
 });
 
-test('latestPushes shortens a long commit message', () => {
-  const rows = latestPushes([push('a/b', 'x'.repeat(200), '2026-12-15T05:00:00Z')]);
-  assert.ok(rows[0].message.length <= 72);
-  assert.ok(rows[0].message.endsWith('…'));
+test('the rendered table shortens a long commit message', () => {
+  const md = buildActivitySection({
+    pushes: pushesFromEvents([push('a/b', 'x'.repeat(200), '2026-12-15T05:00:00Z')]),
+    repos: [],
+    now: new Date('2026-12-15T06:00:00Z')
+  });
+  const row = md.split('\n').find((line) => line.startsWith('| 15 Dec'));
+  assert.ok(row.length < 140, row);
+  assert.ok(row.includes('…'));
 });
 
 test('latestPushes handles a push with no commits', () => {
-  const rows = latestPushes([{ type: 'PushEvent', repo: { name: 'a/b' }, created_at: '2026-12-15T05:00:00Z', payload: {} }]);
+  const rows = pushesFromEvents([{ type: 'PushEvent', repo: { name: 'a/b' }, created_at: '2026-12-15T05:00:00Z', payload: {} }]);
   assert.equal(rows[0].message, 'pushed changes');
 });
 
@@ -74,7 +79,7 @@ test('newestRepos falls back when there is no description', () => {
 
 test('the section names the repositories and commits', () => {
   const md = buildActivitySection({
-    events: [push('sravan793/photon', 'render glass', '2026-12-15T05:00:00Z')],
+    pushes: pushesFromEvents([push('sravan793/photon', 'render glass', '2026-12-15T05:00:00Z')]),
     repos: [{ name: 'photon', html_url: 'https://github.com/sravan793/photon', created_at: '2026-12-15T00:00:00Z', description: 'a path tracer' }],
     now: new Date('2026-12-15T06:00:00Z')
   });
@@ -85,14 +90,14 @@ test('the section names the repositories and commits', () => {
 });
 
 test('the section copes with no activity at all', () => {
-  const md = buildActivitySection({ events: [], repos: [], now: new Date('2026-12-15T06:00:00Z') });
+  const md = buildActivitySection({ pushes: [], repos: [], now: new Date('2026-12-15T06:00:00Z') });
   assert.ok(md.includes('No public pushes yet'));
   assert.ok(md.includes('Nothing public yet'));
 });
 
 test('a pipe in a commit message does not break the table', () => {
   const md = buildActivitySection({
-    events: [push('a/b', 'fix: a|b', '2026-12-15T05:00:00Z')],
+    pushes: pushesFromEvents([push('a/b', 'fix: a|b', '2026-12-15T05:00:00Z')]),
     repos: [],
     now: new Date('2026-12-15T06:00:00Z')
   });
@@ -110,4 +115,24 @@ test('replaceSection swaps only the marked block', () => {
 
 test('replaceSection gives up when the markers are missing', () => {
   assert.equal(replaceSection('# nothing here', 'x'), null);
+});
+
+test('pushesFromRepoCommits reads the real commit message', () => {
+  const rows = pushesFromRepoCommits([
+    { repo: 'sravan793/ping', commit: { message: 'add presence channel', author: { date: '2026-12-15T05:00:00Z' } } }
+  ]);
+  assert.equal(rows[0].message, 'add presence channel');
+  assert.equal(rows[0].repo, 'sravan793/ping');
+});
+
+test('pushesFromRepoCommits skips entries without a message', () => {
+  const rows = pushesFromRepoCommits([{ repo: 'a/b', commit: {} }]);
+  assert.deepEqual(rows, []);
+});
+
+test('a commit message with a newline keeps only the first line', () => {
+  const rows = pushesFromRepoCommits([
+    { repo: 'a/b', commit: { message: 'subject line\n\nbody', author: { date: '2026-12-15T05:00:00Z' } } }
+  ]);
+  assert.equal(rows[0].message, 'subject line');
 });

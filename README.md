@@ -29,6 +29,7 @@ First-year CS at Newton School of Technology. Building a startup in stealth.
 
 | Project | What it is |
 | :--- | :--- |
+| **[Photon](https://sravan793.github.io/photon/)** · [code](https://github.com/sravan793/photon) | A path tracer written from scratch in JavaScript. Real glass, metal and soft shadows, rendering live in your browser. 27 tests, CI. |
 | **[GitCard](https://sravan793.github.io/gitcard/)** · [code](https://github.com/sravan793/gitcard) | Your GitHub as a shareable card. One HTML file, no dependencies, exports a real SVG. |
 | **[TextDiff](https://sravan793.github.io/textdiff/)** · [code](https://github.com/sravan793/textdiff) | Compare two texts line by line, in the browser. Hand-written diff engine, 49 tests, CI on every push. |
 | **[BugFinder](https://bugfinder.manus.space)** · [code](https://github.com/sravan793/bugfinder) | Turn "it's broken" into a developer-ready GitHub issue in 60 seconds. Built with Manus AI. |

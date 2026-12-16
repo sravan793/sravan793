@@ -24,8 +24,8 @@ First-year CS at Newton School of Technology. Building a startup in stealth.
 ### Featured
 
 <p>
+  <a href="https://spendwise-5gea.onrender.com"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=sravan793&repo=spendwise&theme=tokyonight&hide_border=true" alt="SpendWise" /></a>
   <a href="https://sravan793.github.io/photon/"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=sravan793&repo=photon&theme=tokyonight&hide_border=true" alt="Photon" /></a>
-  <a href="https://sravan793.github.io/ping/"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=sravan793&repo=ping&theme=tokyonight&hide_border=true" alt="Ping" /></a>
 </p>
 
 &nbsp;
@@ -57,6 +57,7 @@ First-year CS at Newton School of Technology. Building a startup in stealth.
 
 | Project | What it is | Live |
 | :--- | :--- | :--- |
+| **SpendWise** | Full-stack personal finance tracker: auth, transactions, budgets, analytics, CSV export. React + TypeScript + FastAPI + PostgreSQL, 32 tests, Docker. | [live](https://spendwise-5gea.onrender.com) |
 | **Photon** | A path tracer written from scratch in JavaScript. Real glass, metal and soft shadows, rendering live in your browser. 27 tests, CI. | [demo](https://sravan793.github.io/photon/) |
 | **Ping** | Real-time chat: one-to-one and group rooms, live presence, message history. React + Supabase Realtime + Postgres with row-level security on every table. 37 tests. | [app](https://sravan793.github.io/ping/) |
 | **GitCard** | Your GitHub as a shareable card. One HTML file, no dependencies, exports a real SVG. | [demo](https://sravan793.github.io/gitcard/) |

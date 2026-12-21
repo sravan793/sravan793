@@ -35,10 +35,10 @@ First-year CS at Newton School of Technology. Building a startup in stealth.
 
 | When | Repository | Last commit |
 | :--- | :--- | :--- |
-| 19 Dec | [sravan793/sravan793](https://github.com/sravan793/sravan793) | chore: refresh recent activity |
+| 21 Dec | [sravan793/portfolio](https://github.com/sravan793/portfolio) | portfolio: editorial Editions-style layout, top 6 rail, chapter tiles |
+| 20 Dec | [sravan793/sravan793](https://github.com/sravan793/sravan793) | chore: refresh recent activity |
 | 16 Dec | [sravan793/gitcard](https://github.com/sravan793/gitcard) | fix: language shares add to 100, avatar initials fallback, rate-limit n… |
 | 15 Dec | [sravan793/spendwise](https://github.com/sravan793/spendwise) | docs: add live demo link |
-| 15 Dec | [sravan793/ping](https://github.com/sravan793/ping) | relative asset paths for Pages, and a note on credentials |
 
 ### Newest repositories
 

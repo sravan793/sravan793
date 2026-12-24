@@ -35,8 +35,8 @@ First-year CS at Newton School of Technology. Building a startup in stealth.
 
 | When | Repository | Last commit |
 | :--- | :--- | :--- |
-| 23 Dec | [sravan793/portfolio](https://github.com/sravan793/portfolio) | resume: serve the PDF resume itself and show it on the resume page |
-| 22 Dec | [sravan793/sravan793](https://github.com/sravan793/sravan793) | chore: refresh recent activity |
+| 23 Dec | [sravan793/portfolio](https://github.com/sravan793/portfolio) | portfolio: highlight coursework repos (100 days, open source lab, digit… |
+| 23 Dec | [sravan793/sravan793](https://github.com/sravan793/sravan793) | chore: refresh recent activity |
 | 16 Dec | [sravan793/gitcard](https://github.com/sravan793/gitcard) | fix: language shares add to 100, avatar initials fallback, rate-limit n… |
 | 15 Dec | [sravan793/spendwise](https://github.com/sravan793/spendwise) | docs: add live demo link |
 
